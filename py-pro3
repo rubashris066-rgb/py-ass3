@@ -1,0 +1,61 @@
+Mini Project – Billing System (OOP-Based)
+Aim: Create a billing system using Product and Bill classes to calculate total amount, tax and final bill.
+Program:
+class Product:  
+def __init__(self, name, price, quantity):  
+self.name = name     
+self.price = price    
+self.quantity = quantity  
+def total_price(self):    
+return self.price * self.quantityclass Bill: 
+def __init__(self):    
+self.products = [] 
+def add_product(self, product): 
+self.products.append(product)
+def display_bill(self):
+total = 0 
+print("\n----------- BILL -----------")  
+print("Product\tPrice\tQty\tTotal")  
+for p in self.products:  
+amount = p.total_price()
+total += amount
+print(p.name, "\t", p.price, "\t", p.quantity, "\t", amount)
+tax = total * 0.05 
+final_amount = total + tax      
+print("----------------------------")  
+print("Subtotal:", total)
+print("Tax (5%):", tax)
+print("Final Amount:", final_amount)
+Output:
+----------- BILL -----------
+Product Price Qty Total
+Pen      10    5   50
+Book     50    2   100
+Pencil   5     4   20
+----------------------------
+Subtotal: 170
+Tax (5%): 8.5
+Final Amount: 178.5
+Week 3 – Skills Covered
+Concept	Used in
+Classes	All programs
+Objects	Bank, Library, Calculator
+Constructors	__init__()
+Inheritance	Additional practice
+Polymorphism	Additional practice
+Exception Handling	Calculator
+math module	Mathematical operations
+random module	Random number generation
+datetime module	Date and time
+Important Python Library Examples
+1. Math Module
+import mathprint(math.sqrt(25))print(math.factorial(5))
+Output:
+5.0
+120
+2. Random Module
+import randomprint(random.randint(1, 10))
+Output: Any random number from 1 to 10.
+3. Datetime Module
+import datetimetoday = datetime.date.today()print("Today's Date:", today)
+Output depends on the current date.

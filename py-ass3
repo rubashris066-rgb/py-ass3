@@ -1,0 +1,84 @@
+Week 3 – Python OOP & Libraries
+1. Bank Account Class
+Aim: Create a Bank Account class with deposit, withdraw and display balance methods.
+class BankAccount:  
+def __init__(self, balance): 
+self.balance = balance 
+def deposit(self, amount):  
+self.balance += amount   
+print("Amount Deposited Successfully")
+def withdraw(self, amount):
+if amount <= self.balance and amount > 0:  
+self.balance -= amount 
+print("Amount Withdrawn Successfully")
+else:   
+print("Insufficient Balance or Invalid Amount")  
+def display_balance(self):   
+print("Current Balance:", self.balance)
+account = BankAccount(5000)
+account.deposit(2000)
+account.withdraw(1000)
+account.display_balance()
+Output:
+Amount Deposited Successfully
+Amount Withdrawn Successfully
+Current Balance: 6000
+2. Library Management System (OOP)
+Aim: Create a library management system to add, remove, issue and return books using classes and objects.
+class Library: 
+def __init__(self): 
+self.books = []  
+def add_book(self, book):     
+self.books.append(book)    
+print("Book Added Successfully")   
+def remove_book(self, book):     
+if book in self.books:  
+self.books.remove(book)  
+print("Book Removed Successfully") 
+else:   
+print("Book Not Found") 
+def issue_book(self, book): 
+if book in self.books:  
+self.books.remove(book)    
+print("Book Issued Successfully")
+else: 
+print("Book Not Available")
+def return_book(self, book):
+self.books.append(book) 
+print("Book Returned Successfully")
+def display_books(self):
+print("Available Books:", self.books)
+library = Library()library.add_book("Python")
+library.add_book("Java")library.display_books()
+Output:
+Book Added Successfully
+Book Added Successfully
+Available Books: ['Python', 'Java']
+Book Issued Successfully
+Available Books: ['Java']
+Book Returned Successfully
+Available Books: ['Java', 'Python']
+3. Calculator Class with Exception Handling
+Aim: Create a calculator using a class and handle division-by-zero errors.
+class Calculator:  
+def add(self, a, b):  
+return a + b 
+def subtract(self, a, b): 
+return a - b  
+def multiply(self, a, b):  
+return a * b 
+def divide(self, a, b):
+try:   
+return a / b   
+except ZeroDivisionError:
+return "Cannot divide by zero"
+c = Calculator()
+print("Addition:", c.add(10, 5))
+print("Subtraction:", c.subtract(10, 5))
+print("Multiplication:", c.multiply(10, 5))
+print("Division:", c.divide(10, 0))
+Output:
+Addition: 15
+Subtraction: 5
+Multiplication: 50
+Division: Cannot divide by zero
